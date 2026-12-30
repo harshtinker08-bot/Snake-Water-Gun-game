@@ -12,8 +12,12 @@ This is my first Python game.
 -> Enter w for Water.
 -> Enter g for Gun.
 
+## How to Run
+python main.py
+
 ## Concepts Used
--> Python
+-> Python functions
 -> Random Module
--> Dictionary
+-> Dictionaries
 -> If-Else Statements
+-> user input
